@@ -3,17 +3,22 @@ El planteamiento de nuestra base de datos es almacenar la mayor cantidad de proc
 La ventaja principal de nuestra herramienta respecto a las ya existentes en las paginas oficiales de los fabricantes, es que, en nuestra base de datos, estarán almacenados procesadores de distintas marcas, con lo que nuestros usuarios podrán realizar comparaciones entre productos indistintamente de quien sea su fabricante. Este servicio que ofrecemos facilitara la vida a muchos internautas y nos podría hacer conseguir un buen nicho de usuarios.
 PROCESADOR (nombre(PK), marca, modelo, generacion, fecha_lanzamiento, litografia, nucleos, hilos, frec_basica, frec_turbo, tdp, id_grafica, id_socket, id_arquitectura)
 
-GRAFICA_INTEGRADA(¿id?, nom_grafica, frec_basica, frec_max, memoria_max, 4k)
+PROCESADOR (nombre(PK), cif_fabricante(FK), modelo, generacion, fecha_lanzamiento, litografia, nucleos, hilos, frec_basica, frec_turbo, tdp, id_grafica(FK), id_socket(FK), id_arquitectura(FK))
 
-SOCKET(¿id?, tipo, tecnologia, fecha_lanzamiento)
+GRAFICA_INTEGRADA(id(PK), nom_grafica, frec_basica, frec_max, memoria_max, 4k)
 
-FABRICANTE (nombre, ¿telefono?, ¿email?, web)
+SOCKET(id(PK), tipo, tecnologia, fecha_lanzamiento)
 
-ARQUITECTURA(id, version, diseño)
+FABRICANTE (cif(PK), nombre, direccion, telefono, correo, web)
+ - Telefono: Solo 1 telefono
+ - Correo: Solo 1 correo
+ - Web: Solo 1 web
+
+ARQUITECTURA(id(PK), version, diseño)
  relacion isa arquitectura -> Exclusiva y total
      - ARM (tecnologia)
  - Tecnologia: Conjuntos de instrucciones adicionales e implementacion de ciertas arquitecturas (Thumb o Jazelle)
- - 
+ 
      - AMD64 (estandar)
  
  - Estandar: Que estandar sigue dentro de la arquitectura AMD64 (x86-64 o AMD64)
