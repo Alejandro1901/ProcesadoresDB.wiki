@@ -16,11 +16,11 @@ FABRICANTE (cif(PK), nombre, direccion, telefono, correo, web)
 
 ARQUITECTURA(id(PK), version, diseño)
  relacion isa arquitectura -> Exclusiva y total
-     - ARM (tecnologia)
- - Tecnologia: Conjuntos de instrucciones adicionales e implementacion de ciertas arquitecturas (Thumb o Jazelle)
+   - ARM (tecnologia)
+     - Tecnologia: Conjuntos de instrucciones adicionales e implementacion de ciertas arquitecturas (Thumb o Jazelle)
  
-     - AMD64 (estandar)
+   - AMD64 (estandar)
  
- - Estandar: Que estandar sigue dentro de la arquitectura AMD64 (x86-64 o AMD64)
+     - Estandar: Que estandar sigue dentro de la arquitectura AMD64 (x86-64 o AMD64)
  
  En esta entidad tenemos una relacion ISA debido a que las entidades ARM y AMD64, aunque cuentan con atributos comunes, tambien cuentan con campos que no comparten, por lo que la mejor manera de abordar este problema es aplicando los conceptos de generalización (mediante una superclase llamada ARQUITECTURA, la cual contara con los atributos comunes), especialización (mediante las dos subclases ARM y AMD64, las cuales tienen campos que las diferencian) y herencia (ya que los atributos de la superclase son compartidos por ambas subclases).
