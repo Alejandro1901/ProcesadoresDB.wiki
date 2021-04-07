@@ -1,3 +1,5 @@
+![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/entidad-relacion.png)
+
 **CARDINALIDADES**
  
 - Fabricante crea 1 o más procesadores.
