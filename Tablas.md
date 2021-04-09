@@ -14,11 +14,11 @@
 **ARQUITECTURA** (id(PK), version, diseño)
  relacion isa arquitectura -> Exclusiva y total
 
-        - **ARM** (tecnologia)
+        * **ARM** (tecnologia)
 
  - Tecnologia: Conjuntos de instrucciones adicionales e implementacion de ciertas arquitecturas (Thumb o Jazelle)
  
- 	- **x86-64** (estandar)
+ 	* **x86-64** (estandar)
  
  - Estandar: Que estandar sigue dentro de la arquitectura x86-64 (Intel64 o AMD64)
  
