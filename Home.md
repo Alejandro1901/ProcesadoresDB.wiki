@@ -5,6 +5,12 @@
 * [Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
 * [Planteamiento](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Planteamiento)
 * [Tablas](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Tablas)
+    * [Procesador](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Procesador)
+    * [Grafica integrada](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Grafica-integrada)
+    * [Socket](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Socket)
+    * [Placa Base](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Placa-Base)
+    * [Fabricante](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Fabricante)
+    * [Arquitectura](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Arquitectura)
 * [Cardinalidades](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Cardinalidades)
 * [Fortaleza de las entidades](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Entidades-debiles-y-fuertes)
 
