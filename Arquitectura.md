@@ -4,8 +4,8 @@
 
 * **diseño:** Cadena (Ej: Cortex-A9)
 
-    ## ARM
-        * **tecnologia:** Cadena (Ej: Thumb) (podria ser un enum de Thumb y Jazelle)
+## ARM
+* **tecnologia:** Cadena (Ej: Thumb) (podria ser un enum de Thumb y Jazelle)
 
-    ## x86-64
-        * **estandar:** Cadena (Ej: Intel 64) (podria ser un enum de AMD 64 y de Intel 64)
+## x86-64
+* **estandar:** Cadena (Ej: Intel 64) (podria ser un enum de AMD 64 y de Intel 64)
