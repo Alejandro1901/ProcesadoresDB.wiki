@@ -1,5 +1,3 @@
-# PROCESADOR
-***
 * **nombre(PK):** Cadena de texto (Ej: i7-10700K)
 * **cif(FK):** Cadena de texto (Ej: S0794867B)
 * **modelo:** Cadena de texto (Ej: Core i7)
