@@ -13,6 +13,7 @@
 
 **ARQUITECTURA** (id(PK), version, diseño)
  relacion isa arquitectura -> Exclusiva y total
+
  	- **ARM** (tecnologia)
  - Tecnologia: Conjuntos de instrucciones adicionales e implementacion de ciertas arquitecturas (Thumb o Jazelle)
  
