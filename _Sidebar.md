@@ -11,4 +11,4 @@
 * [Fortaleza de las entidades](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Entidades-debiles-y-fuertes)
 * [Manual de instalación](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-instalaci%C3%B3n)
 * [Manual de usuario](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-Usuario)
-* [Manual de administración](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-Usuario)
+* [Manual de administración](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-administraci%C3%B3n)
