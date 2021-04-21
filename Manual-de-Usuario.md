@@ -1,5 +1,1 @@
-![Hojv](https://drive.google.com/file/d/16fq-aUb4yAkaJFEcraqNlxPbPu1H_C9d/view?usp=drivesdk)Casos de uso de la aplicacion Procesadores
-
-![](https://drive.google.com/file/d/15GtdAZLH9m6Ydp45r7d2mfjCi_GqZqKe/view?usp=sharing)
-
-https://drive.google.com/uc?export=view&id=
+![yeepa](https://www.dropbox.com/s/1dqby4dhdup7uoq/Caso%20de%20uso_Procesadores?dl=0)
