@@ -8,9 +8,11 @@
 
 * **id_arquitectura:** Int (Ej: 1) (Referenciada a arquitectura.id)
 
-* **nombre:** Cadena de texto (Ej: Intel I7700k)
+* **marca:** Cadena de texto (Ej: Intel)
 
-* **modelo:** Cadena de texto (Ej: Core i7)
+* **modelo:** Cadena de texto (Ej: I7700k)
+
+* **familia:** Cadena de texto (Ej: Core i7)
 
 * **generacion:** Int (Ej: 10)
 
