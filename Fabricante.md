@@ -1,6 +1,6 @@
 * **CodigoFabricante(PK):** Cadena (Ej: S0794867B)
 
-* **nombre:** Cadena (Ej: Intel)
+* **nombre:** Cadena (Ej: Intel) (SOLO UNO)
 
 * **direccion:** Cadena (Ej: Calle Paco, Nº60, Madrid, España) (SOLO UNO)
 
