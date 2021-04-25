@@ -1,6 +1,8 @@
-* **nombre(PK):** Cadena de texto (Ej: i7-10700K)
+* **id(PK):** Cadena de texto (Ej: 123451)
 
-* **cif(FK):** Cadena de texto (Ej: S0794867B) (Referenciada a fabricante.cif)
+* **CodigoFabricante(FK):** Cadena de texto (Ej: S0794867B) (Referenciada a fabricante.CodigoFabricante)
+
+* **nombre:** Cadena de texto (Ej: Intel I7700k)
 
 * **modelo:** Cadena de texto (Ej: Core i7)
 
