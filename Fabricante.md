@@ -1,4 +1,4 @@
-* **cif(PK):** Cadena (Ej: S0794867B)
+* **CodigoFabricante(PK):** Cadena (Ej: S0794867B)
 
 * **nombre:** Cadena (Ej: Intel)
 
