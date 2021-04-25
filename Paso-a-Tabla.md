@@ -15,3 +15,7 @@ No hemos tenido que hacer cambios en la mayoría de tablas, excepto en la tabla 
 **PROCESADOR-GRAFICA_INTEGRADA** (id_procesador(PK),id_grafica_integrada(FK))
  - id_procesador: Es la clave primaria de la tabla PROCESADOR
  - id_grafica_integrada: Es la clave primaria de la tabla GRAFICA_INTEGRADA
+
+Quedaria así la nueva estructuura de la base de datos:
+
+![paso a tablas - estructura](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/paso%20a%20tablas.png)
