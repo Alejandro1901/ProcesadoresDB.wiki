@@ -2,6 +2,12 @@
 
 * **CodigoFabricante(FK):** Cadena de texto (Ej: S0794867B) (Referenciada a fabricante.CodigoFabricante)
 
+* **id_grafica:** Int (Ej: 2) (Referenciada a grafica_integrada.id)
+
+* **id_socket:** Int (Ej: 3) (Referenciada a socket.id)
+
+* **id_arquitectura:** Int (Ej: 1) (Referenciada a arquitectura.id)
+
 * **nombre:** Cadena de texto (Ej: Intel I7700k)
 
 * **modelo:** Cadena de texto (Ej: Core i7)
@@ -22,8 +28,4 @@
 
 * **tdp:** Int (Ej: 125) (Consumo energetico de la cpu)
 
-* **id_grafica:** Int (Ej: 2) (Referenciada a grafica_integrada.id)
-
-* **id_socket:** Int (Ej: 3) (Referenciada a socket.id)
-
-* **id_arquitectura:** Int (Ej: 1) (Referenciada a arquitectura.id)
+* **Precio-medio** Int (Ej: 215€) 
