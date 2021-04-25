@@ -1,4 +1,4 @@
-**PROCESADOR** (nombre(PK), cif_fabricante(FK), modelo, generacion, fecha_lanzamiento, litografia, nucleos, hilos, frec_basica, frec_turbo, tdp, id_grafica(FK), id_socket(FK), id_arquitectura(FK))
+**PROCESADOR** id(PK), cif_fabricante(FK),id_grafica(FK), id_socket(FK), id_arquitectura(FK), nombre, modelo, generacion, fecha_lanzamiento, litografia, nucleos, hilos, frec_basica, frec_turbo, tdp, precio-medio
 
 **GRAFICA_INTEGRADA** (id(PK), nom_grafica, frec_basica, frec_max, resolucion)
 
