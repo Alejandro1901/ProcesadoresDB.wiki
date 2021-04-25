@@ -6,7 +6,7 @@
 
 **PLACA_BASE** (id(PK), nombre,  id_socket(FK))
 
-**FABRICANTE** (CodigoFabricante(PK), nombre, direccion, telefono, correo, web)
+**FABRICANTE** (CodigoFabricante(PK), nombre, direccion, pais, ciudad, codigo_postal, telefono, correo, web)
  - Telefono: Solo 1 telefono
  - Correo: Solo 1 correo
  - Web: Solo 1 web
