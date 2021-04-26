@@ -10,9 +10,9 @@
 
 * **marca:** Cadena de texto (Ej: Intel)
 
-* **modelo:** Cadena de texto (Ej: I7700k)
-
 * **familia:** Cadena de texto (Ej: Core i7)
+
+* **modelo:** Cadena de texto (Ej: I7700k)
 
 * **generacion:** Int (Ej: 10)
 
