@@ -2,7 +2,7 @@
 
 * **nombre:** Cadena (Ej: Intel) (SOLO UNO)
 
-* **direccion:** Cadena (Ej: Calle Paco, Nº60, Madrid, España) (SOLO UNO)
+* **direccion:** Cadena (Ej: Calle Paco, Nº60) (SOLO UNO)
 
 * **país:** Cadena (Ej: España) (SOLO UNO)
 
