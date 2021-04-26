@@ -1,6 +1,6 @@
 * **id(PK):** Cadena de texto (Ej: 123451)
 
-* **CodigoFabricante(FK):** Cadena de texto (Ej: S0794867B) (Referenciada a fabricante.CodigoFabricante)
+* **codigo_fabricante(FK):** Cadena de texto (Ej: S0794867B) (Referenciada a fabricante.CodigoFabricante)
 
 * **id_grafica:** Int (Ej: 2) (Referenciada a grafica_integrada.id)
 
