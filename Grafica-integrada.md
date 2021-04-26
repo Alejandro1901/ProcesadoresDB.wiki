@@ -6,4 +6,4 @@
 
 * **frec_max:** Float (Ej: 1.20)
 
-* **resolucion:** Cadena (Ej: 4K)
+* **resolucion:** Cadena (Sera un enum)(Ej: 4K)
