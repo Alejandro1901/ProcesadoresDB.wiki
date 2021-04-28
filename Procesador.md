@@ -30,4 +30,4 @@
 
 * **tdp:** Int (Ej: 125) (Consumo energetico de la cpu)
 
-* **Precio-medio** Int (Ej: 215€) 
+* **precio_medio** Int (Ej: 215€) 
