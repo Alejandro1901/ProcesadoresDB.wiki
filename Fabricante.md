@@ -3,6 +3,12 @@
 * **nombre:** Cadena (Ej: Intel) (SOLO UNO)
 
 * **direccion:** Cadena (Ej: Calle Paco, Nº60, Madrid, España) (SOLO UNO)
+
+* **ciudad:** Cadena (Ej: Madrid) (SOLO UNO)
+
+* **pais:** Cadena (Ej: España) (SOLO UNO)
+
+* **codigo_postal::** Int (39654) (SOLO UNO)
  
 * **telefono:** Int (Ej: 922456789) (SOLO UNO)
 
