@@ -1,1 +1,1 @@
-![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/Trabajo_Final_BAE(3).png)
+![paso a tablas - estructura](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/paso%20a%20tablas.png)
