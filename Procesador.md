@@ -1,4 +1,4 @@
-* **id(PK):** Cadena de texto (Ej: 123451)
+* **id(PK):** int (Ej: 123451)
 
 * **codigo_fabricante(FK):** Cadena de texto (Ej: S0794867B) (Referenciada a fabricante.CodigoFabricante)
 
