@@ -1,1 +1,1 @@
-![paso a tablas - estructura](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/paso%20a%20tablas.png)
+![paso a tablas - estructura](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/diagrama%20e-r.png)
