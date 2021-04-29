@@ -22,9 +22,9 @@
 
 * **hilos:** Int (Ej: 8)
 
-* **frec_basica:** Float (Ej: 3,80)
+* **frecuencia:** Float (Ej: 3,80)
 
-* **frec_turbo:** Float (Ej: 5,10)
+* **overclock:** boolean (Ej: 5,10)
 
 * **tdp:** Int (Ej: 125) (Consumo energetico de la cpu)
 
