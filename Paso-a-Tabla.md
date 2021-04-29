@@ -4,7 +4,7 @@
 
 **SOCKET (1:1) - PROCESADOR (1:N)** -> Se propaga la clave de Socket a Procesador como clave foranea (id_socket)
 
-**SOCKET (1:1) - PLACA_BASE (1:N)** -> Se propaga la clave de Socket a Procesador como clave foranea (id_socket)
+**SOCKET (1:1) - PLACA_BASE (1:N)** -> Se propaga la clave de Socket a Placa Base como clave foranea (id_socket)
 
 **ARQUITECTURA (1:1) - PROCESADOR (1:N)** -> Se propaga la clave de Arquitectura a Procesador como clave foranea (id_arquitectura)
 
