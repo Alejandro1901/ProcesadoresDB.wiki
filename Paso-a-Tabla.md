@@ -1,6 +1,6 @@
 **FABRICANTE (1:1) - PROCESADOR (1:N)** -> Se propaga la clave de Fabricante a Procesador como clave foranea (cif_fabricante)
 
-**GRAFICA_INTEGRADA (0:1) - PROCESADOR (0:N)** -> Creamos uan nueva tabla: PROCESADOR-GRAFICA_INTEGRADA (id_procesador(PK),id_grafica_integrada(FK)) que contendra como clave primaria la clave primaria del lado N (PROCESADOR) y como clave foranea la clave del lado 1 (GRAFICA_INTEGRADA).
+**GRAFICA_INTEGRADA (0:1) - PROCESADOR (0:N)** -> Creamos una nueva tabla: PROCESADOR-GRAFICA_INTEGRADA (id_procesador(PK),id_grafica_integrada(FK)) que contendra como clave primaria la clave primaria del lado N (PROCESADOR) y como clave foranea la clave del lado 1 (GRAFICA_INTEGRADA).
 
 **SOCKET (1:1) - PROCESADOR (1:N)** -> Se propaga la clave de Socket a Procesador como clave foranea (id_socket)
 
