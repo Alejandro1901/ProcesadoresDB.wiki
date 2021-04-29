@@ -18,4 +18,4 @@ No hemos tenido que hacer cambios en la mayoría de tablas, excepto en la tabla 
 
 Quedaria así la nueva estructura de la base de datos:
 
-![paso a tablas - estructura](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/paso%20a%20tablas.png)
+![paso a tablas - estructura](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/paso%20a%20tabla.png)
