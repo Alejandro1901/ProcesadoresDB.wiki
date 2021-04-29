@@ -24,6 +24,6 @@
 
 * **overclock:** boolean (Ej: 5,10)
 
-* **tdp:** Int (Ej: 125) (Consumo energetico de la cpu)
+* **tdp:** Int (Ej: 125) (Thermal Design Power, que es lo que mide cuanto se llega a calentar el procesador o cuando va dejando de rendir al maximo)
 
 * **precio_medio** Float (Ej: 215€) 
