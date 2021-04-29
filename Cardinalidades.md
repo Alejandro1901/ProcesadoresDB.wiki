@@ -1,4 +1,4 @@
-![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/Trabajo_Final_BAE(3).png)
+![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/diagrama%20e-r.png)
 
 **CARDINALIDADES**
  
