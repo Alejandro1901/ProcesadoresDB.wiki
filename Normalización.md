@@ -18,4 +18,4 @@ Estos cambios han surgido para evitar la dependencia transitiva que existian ent
 
 ***
 
-![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/normalizacio.png)
+![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/normalizacion.png)
