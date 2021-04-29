@@ -16,8 +16,6 @@
 
 * **fecha_lanzamiento:** Tipo Date (Ej: 21-02-2011)
 
-* **litografia:** Int (Ej: 14)
-
 * **nucleos:** Int (Ej: 4)
 
 * **hilos:** Int (Ej: 8)
