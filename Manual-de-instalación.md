@@ -23,3 +23,5 @@
     Esta base de datos se ideo con el objetivo de almacenar una gran cantidad de procesadores de diferentes fabricantes, tenemos como objetivo darle a la gente una herramienta donde puedan identificar diferentes tipos de procesadores y donde estará almacenada una cantidad inmensa de información sobre diferentes procesadores.
 
     La ventaja principal de nuestra herramienta respecto a las ya existentes en las paginas oficiales de los fabricantes, es que, en nuestra base de datos, estarán almacenados procesadores de distintas marcas, con lo que nuestros usuarios podrán encontrar productos indistintamente de quien sea su fabricante.
+
+    2.2 Herramientas fundamentales
