@@ -1,4 +1,25 @@
-# Indice
+### Indice (Aun no esta)
+
 1. INTRODUCCION
-Objeto
-        Este manual describe como utilizar ProcesadoresDB, una base de datos que es capaz de almacenar una gran cantidad de procesadores e información relacionada con ellos
+
+    1.1 Objeto
+        
+    Este manual describe como instalar ProcesadoresDB, una base de datos que es capaz de almacenar una gran cantidad de procesadores e 
+    información relacionada con ellos.
+
+    El manual asume que tiene conocimientos basicos sobre su sistema operativo y que sabe desenvolverse en operaciones basicas como 
+    gestion de archivos y carpetas.
+
+    Para obtener ayuda adicional o si alguna de sus dudas no ha sido resuelta puede probar a ponerse en contacto con [Alejandro1901](https://github.com/Alejandro1901) o con [GersanCabo](https://github.com/GersanCabo)
+
+    1.2 Alcance
+
+    Este manual se dirige a cualquier usuario que quiera utilizar la base de datos y no sepa como instalarla en su dispositivo
+
+2. DESCRIPCION DEL SISTEMA
+
+    2.1 Antecedentes
+
+    Esta base de datos se ideo con el objetivo de almacenar una gran cantidad de procesadores de diferentes fabricantes, tenemos como objetivo darle a la gente una herramienta donde puedan identificar diferentes tipos de procesadores y donde estará almacenada una cantidad inmensa de información sobre diferentes procesadores.
+
+    La ventaja principal de nuestra herramienta respecto a las ya existentes en las paginas oficiales de los fabricantes, es que, en nuestra base de datos, estarán almacenados procesadores de distintas marcas, con lo que nuestros usuarios podrán encontrar productos indistintamente de quien sea su fabricante.
