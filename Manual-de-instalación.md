@@ -25,3 +25,6 @@
     La ventaja principal de nuestra herramienta respecto a las ya existentes en las paginas oficiales de los fabricantes, es que, en nuestra base de datos, estarán almacenados procesadores de distintas marcas, con lo que nuestros usuarios podrán encontrar productos indistintamente de quien sea su fabricante.
 
     2.2 Herramientas fundamentales
+
+    Sera necesario contar en nuestro ordenador con el **JRE** de JAVA (tambien valdra el **JDK** o **OpenJDK**)
+    > La funcion del JRE es permitir la ejecucion de programas Java, motivo por el que lo necesitamos, ya que nuestra base de datos es gestionada a traves de un programa Java.
