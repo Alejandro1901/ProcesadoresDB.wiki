@@ -37,7 +37,17 @@
 
     No obstante, el JRE tiene unos requisitos minimos:
 
-    **Windows**
+    * RAM: 128 MB
+    * Espacio en disco: 124 MB para JRE; 2 MB para Java Update
+    * Procesador: Mínimo Pentium 2 a 266 MHz
+
+4. RECURSOS SOFTWARE
+
+    4.1 Sistema Operativo
+
+    Podemos asegurar la instalacion del JRE en los siguientes SO:
+
+    Windows
 
     Windows 10 (8u51 y superiores)
     Windows 8.x (escritorio)
@@ -45,16 +55,13 @@
     Windows Vista SP2
     Windows Server 2008 R2 SP1 (64 bits)
     Windows Server 2012 y 2012 R2 (64 bits)
-    RAM: 128 MB
-    Espacio en disco: 124 MB para JRE; 2 MB para Java Update
-    Procesador: Mínimo Pentium 2 a 266 MHz
 
-    **Mac OS**
+    Mac OS
 
     Mac con Intel que ejecuta Mac OS X 10.8.3+, 10.9+
     Privilegios de administrador para la instalación
 
-    **Linux**
+    Linux
 
     Oracle Linux 5.5+1
     Oracle Linux 6.x (32 bits), 6.x (64 bits)2
