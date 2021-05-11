@@ -1,5 +1,3 @@
-### Indice (Aun no esta)
-
 1. INTRODUCCION
 
     1.1 Objeto
