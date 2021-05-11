@@ -74,3 +74,17 @@
     Ubuntu Linux 14.x (8u25 y superiores)
     Ubuntu Linux 15.04 (8u45 y superiores)
     Ubuntu Linux 15.10 (8u65 y superiores)
+
+5. INSTALACION Y CONFIGURACION DEL JRE
+
+    Para instalar el JRE nos dirigimos directamente a la pagina de descarga (https://www.java.com/es/download/)
+
+    Descargamos el instalador para nuestro SO y lo ejecutamos.
+
+    Se iniciará el proceso de instalación. Haga clic en el botón Instalar para aceptar los términos de la licencia y continuar con la instalación. 
+
+    ![java-welcome](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/java_welcome-es.jpg)
+
+    Oracle colabora con empresas que ofrecen distintos productos. Es posible que el instalador le ofrezca la opción de instalar estos programas como parte de la instalación de Java. Si no desea ninguno, haga clic en el botón Siguiente para proseguir con el proceso de instalación. 
+
+    Se abrirán varios cuadros de diálogo con información para completar las últimas etapas del proceso de instalación; haga clic en Cerrar en el último cuadro de diálogo. Con esta acción se completará el proceso de instalación de Java. 
