@@ -73,7 +73,7 @@
     Ubuntu Linux 15.04 (8u45 y superiores)
     Ubuntu Linux 15.10 (8u65 y superiores)
 
-5. INSTALACION Y CONFIGURACION DEL JRE
+5. INSTALACION DEL JRE
 
     Para instalar el JRE nos dirigimos directamente a la pagina de descarga (https://www.java.com/es/download/)
 
