@@ -11,7 +11,7 @@
  - Correo: Solo 1 correo
  - Web: Solo 1 web
 
-**ARQUITECTURA** (id(PK), version, diseño)
+**ARQUITECTURA** (id(PK), version_arquitectura, diseño)
  relacion isa arquitectura -> Exclusiva y total
 
     * **ARM** (tecnologia)
