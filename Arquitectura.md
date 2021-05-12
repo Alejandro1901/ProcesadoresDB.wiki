@@ -1,6 +1,6 @@
 * **id(PK):** Int (Ej: 1)
 
-* **version:** Cadena (Ej: ARM) (podria ser un enum de ARM y x86-64)
+* **version:** Cadena
 
 * **diseño:** Cadena (Ej: ARMv7-A)
 
