@@ -1,8 +1,8 @@
 * **id(PK):** Int (Ej: 1)
 
-* **version:** Cadena (Ej: ARMv7-A)
+* **version:** Cadena (Ej: ARM) (podria ser un enum de ARM y x86-64)
 
-* **diseño:** Cadena (Ej: Cortex-A9)
+* **diseño:** Cadena (Ej: ARMv7-A)
 
 ## ARM
 * **tecnologia:** Cadena (Ej: Thumb) (podria ser un enum de Thumb y Jazelle)
