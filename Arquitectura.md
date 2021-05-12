@@ -1,6 +1,6 @@
 * **id(PK):** Int (Ej: 1)
 
-* **version:** Cadena
+* **version_arquitectura:** Cadena
 
 * **diseño:** Cadena (Ej: ARMv7-A)
 
