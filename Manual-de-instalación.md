@@ -56,7 +56,7 @@
 
     Mac OS
 
-    Mac con Intel que ejecuta Mac OS X 10.8.3+, 10.9+
+    Mac OS X 10.8.3+, 10.9+
     Privilegios de administrador para la instalación
 
     Linux
