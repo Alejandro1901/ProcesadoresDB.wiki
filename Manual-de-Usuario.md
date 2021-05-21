@@ -2,9 +2,13 @@
 El menu aparecera de la siguiente manera:
 
 ¡Hola! Bienvenido a ProcesadoresDB
+
 ¿Que tipo de usuario eres?
+
     1. Admin
+
     2. Usuario estandar
+
     3. Salir
 
 Escribe una de las opciones
