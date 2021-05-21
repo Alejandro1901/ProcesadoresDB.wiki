@@ -149,6 +149,7 @@ Nos aparecera el siguiente menu:
 7. Placa Base
 8. Zocalo
 9. Atras
+
 Escribe una de las opciones
 
 Escribe una de las opciones
