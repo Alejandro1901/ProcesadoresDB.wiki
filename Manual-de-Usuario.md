@@ -5,11 +5,11 @@ El menu aparecera de la siguiente manera:
 
 ¿Que tipo de usuario eres?
 
-    1. Admin
+  1. Admin
 
-    2. Usuario estandar
+  2. Usuario estandar
 
-    3. Salir
+  3. Salir
 
 Escribe una de las opciones
 
