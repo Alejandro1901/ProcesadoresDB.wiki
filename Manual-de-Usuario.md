@@ -120,4 +120,15 @@ Cada una de las opciones hace lo siguiente:
     - Generacion: Es la generacion del procesador, en caso de que no se divida por generaciones tendra la generacion 1.
     - Id de la grafica integrada: En caso de que el procesador tengaa grafica integrada, aqui se mostrara la misma.
 
+  - Placa base: Nos permite crear un campo en la tabla PlacaBase, para ello escribimos los siguientes atributos:
+    - Id: Es la ID con la que se identificara la placa base en la BBDD.
+    - Id del socket: Es la id del socket que equipa la placa base.
+    - Nombre de la placa base: Es el nombre comercia de la placa base.
+
+  - Zocket: Nos permite crear un campo en la tabla Zocalo, para ello escribimos los siguientes atributos:
+    - Id: Es la ID con la que se identificara el zocalo en la BBDD.
+    - Tipo: Es el nombre del propio zocalo.
+    - Tecnologia: Es la tecnologia utilizada para la conexion del CPU con el Socket (LGA,PGA,BGA).
+    - Fecha del lanzamiento: Es la fecha en la que se lanzo el socket.
+
 <a href="https://drive.google.com/uc?export=view&id=<1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B>"><img src="https://drive.google.com/uc?export=view&id=1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
