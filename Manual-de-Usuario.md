@@ -82,6 +82,6 @@ Cada una de las opciones hace lo siguiente:
     - Version: Por ahora, solo existen dos versiones de arquitecturas para procesadores, estas son ARM o x86-64.
     - Diseño: Este es el propio nombre de la arquitectura, por ejemplo "Comet Lake", "Zen 2" o "Cortex-A78".
     - Estandar: Este atributo es opcional, ya que los procesadores ARM no lo tienen. Existen dos estandares relevantes en el mercado a dia de hoy, el de Intel (Intel 64) y el de AMD (AMD 64), lo que no significa que en el futuro esto pueda variar.
-    - Tecnologia
+    - Tecnologia: Este atributo es opcional, ya que los procesadores x86-64 no lo tienen. Existen dos tecnologias actuales en ARM, estas son Thumb y Jazzelle, ganando bastante relevancia la primera estos ultimos años.
 
 <a href="https://drive.google.com/uc?export=view&id=<1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B>"><img src="https://drive.google.com/uc?export=view&id=1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
