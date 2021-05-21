@@ -42,4 +42,22 @@ Cada una de las acciones hace lo siguiente
 
   - Listar: Nos listara todos los campos existentes en la tabla que seleccionemos.
 
+### 2. Menu Usuario
+
+Nos aparecera el siguiente menu:
+
+Usted ha iniciado sesion como Usuario
+¿Que accion desea realizar?
+1. Buscar
+2. Listar
+3. Salir
+
+Escribe una de las opciones
+
+Cada una de las acciones hace lo siguiente
+
+  - Buscar: Nos permite encontrar un campo en alguna tabla mediante su id.
+
+  - Listar: Nos listara todos los campos existentes en la tabla que seleccionemos.
+
 <a href="https://drive.google.com/uc?export=view&id=<1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B>"><img src="https://drive.google.com/uc?export=view&id=1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
