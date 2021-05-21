@@ -84,4 +84,25 @@ Cada una de las opciones hace lo siguiente:
     - Estandar: Este atributo es opcional, ya que los procesadores ARM no lo tienen. Existen dos estandares relevantes en el mercado a dia de hoy, el de Intel (Intel 64) y el de AMD (AMD 64), lo que no significa que en el futuro esto pueda variar.
     - Tecnologia: Este atributo es opcional, ya que los procesadores x86-64 no lo tienen. Existen dos tecnologias actuales en ARM, estas son Thumb y Jazzelle, ganando bastante relevancia la primera estos ultimos años.
 
+  - Fabricante: Nos permite crear un campo en la tabla Fabricante, escribiendo para ello los siguientes atributos:
+    - Codigo: El codigo por el que se identifica al fabricante, en España se usa el NIF pero variara en otros paises.
+    - Codigo Postal: El codigo postal del lugar donde se ubica la sede del fabricante.
+    - Nombre: Nombre empresarial.
+    - Numero: Numero de la direccion de la sede del fabricante.
+    - Pais: Pais donde se ubica la sede del fabricante.
+    - Calle: Calle donde se ubica la sede del fabricante.
+    - Telefono: Telefono de contacto para comunicarse con el fabricante.
+    - Correo: Correo de contacto para comunciarse con el fabricante.
+    - Web: Web oficial del fabricante.
+
+  - GraficaIntegrada: Nos permite crear un campo en la tabla GraficaIntegrada, escribiendo para ellos los siguientes atributos:
+    - Id: Es la ID con la que se identificara la grafica integrada en la BBDD.
+    - Nombre de la grafica integrada: Es el nombre comercial de la grafica integrada.
+    - Frecuencia basica: Este numero identifica la velocidad, en una situacion normal, de la grafica integrada.
+    - Frecuencia turbo: Este numero identifica la velocidad, en una situacion demandante, de la grafica integrada.
+    - Memoria maxima: Es la cantidad de memoria RAM que sera capaz de utilizar la grafica integrada.
+    - Resolucion: La maxima resolucion soportada por el procesador (720p, 1080p, 2K, 4K, 8K o,incluso, 16K).
+
+  - 
+
 <a href="https://drive.google.com/uc?export=view&id=<1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B>"><img src="https://drive.google.com/uc?export=view&id=1J4wU1VJgDi9R97VdTBHjhAryQ8WUI8-B" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
