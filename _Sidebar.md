@@ -1,4 +1,4 @@
-* [Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
+* ![](https://thenounproject.com/search/?q=arujun+adamson+brain&i=817)[Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
 * [Planteamiento](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Planteamiento)
 * [Tablas](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Tablas)
     * [Procesador](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Procesador)
