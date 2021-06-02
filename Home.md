@@ -1,6 +1,6 @@
 # ¡Bienvenidos a nuestra base de datos sobre procesadores!
 
-# Base de Datos de Procesadores 
+ProcesadoresDB
 ![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/Procesadores_Intel.jpg)
 ***
 ## INDICE
