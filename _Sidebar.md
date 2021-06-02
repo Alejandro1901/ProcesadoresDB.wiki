@@ -1,4 +1,4 @@
-* ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Full_Star_Yellow.svg/1200px-Full_Star_Yellow.svg.png)[Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
+* [Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
 * [Planteamiento](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Planteamiento)
 * [Tablas](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Tablas)
     * [Procesador](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Procesador)
