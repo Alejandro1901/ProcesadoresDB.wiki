@@ -1,5 +1,7 @@
 # ¡Bienvenidos a nuestra base de datos sobre procesadores!
 
+# Base de Datos de Procesadores 
+![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/Procesadores_Intel.jpg)
 ***
 ## INDICE
 * [Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
@@ -19,8 +21,5 @@
 * [Manual de instalación](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-instalaci%C3%B3n)
 * [Manual de usuario](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-Usuario)
 * [Manual de administración](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-administraci%C3%B3n)
-
-# Base de Datos de Procesadores 
-![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/Procesadores_Intel.jpg)
 
 
