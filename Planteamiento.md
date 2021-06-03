@@ -8,7 +8,7 @@ La ventaja principal de nuestra herramienta respecto a las ya existentes en las 
 
 * Un procesador tendra o no tendra grafica integrada, pero en ningún caso tendra más de una. Por otro lado, varios procesadores pueden tener la misma grafica integrada.
 
-* Un procesador solo podra alojarse en un tipo de socket, mientras que en un socket podran alojarse uno o varios tipos de procesadores (por ejemplo el LGA 1150 puede alojar todos los Intel Core de 4º y 5º generación).
+* Un procesador solo podra alojarse en un tipo de socket, mientras que en un socket podran alojarse uno o varios tipos de procesadores (por ejemplo el [LGA 1150](https://es.wikipedia.org/wiki/LGA_1150) puede alojar todos los Intel Core de 4º y 5º generación).
 
 * Una placa base solo puede tener un tipo de socket, incluyendo las [placas con varios socket](https://sites.google.com/site/elabcdelasmotherbroads/-que-es-una-placa-multiprocesador). Por otra parte, un socket estara colocado en una o más placas bases del mercado.
 
