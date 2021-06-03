@@ -4,7 +4,7 @@ La ventaja principal de nuestra herramienta respecto a las ya existentes en las 
 
 ### Restricciones
 
-* Un fabricante puede crear uno o más procesadores, pero los procesadores solo pueden ser creados por un fabricante.
+* Un fabricante puede crear uno o más procesadores, pero un procesador solo puede ser creado por un fabricante.
 
 * Un procesador tendra o no tendra grafica integrada, pero en ningún caso tendra más de una. Por otro lado, varios procesadores pueden tener la misma grafica integrada.
 
