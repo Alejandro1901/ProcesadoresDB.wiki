@@ -10,6 +10,6 @@ La ventaja principal de nuestra herramienta respecto a las ya existentes en las 
 
 * Un procesador solo podra alojarse en un tipo de socket, mientras que en un socket podran alojarse uno o varios tipos de procesadores (por ejemplo el LGA 1150 puede alojar todos los Intel Core de 4º y 5º generación).
 
-* Una placa base solo puede tener un tipo de socket, incluyendo las placas con varios socket. Por otra parte, un socket estara colocado en una o más placas bases del mercado.
+* Una placa base solo puede tener un tipo de socket, incluyendo las [placas con varios socket](https://sites.google.com/site/elabcdelasmotherbroads/-que-es-una-placa-multiprocesador). Por otra parte, un socket estara colocado en una o más placas bases del mercado.
 
 * Un procesador solamente puede tener una arquitectura, ya que seria un sinsentido que tuviese más o ninguna. Una arquitectura, por su parte, sera la base que se ha seguido para fabricar uno o más procesadores.
