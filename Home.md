@@ -1,6 +1,9 @@
 # ¡Bienvenidos a nuestra base de datos sobre procesadores!
 ***
 ![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/Procesadores_Intel.jpg)
+
+
+**¡AVISO!** Este proyecto ha sido realizado con fines educativos, no con fines comerciales ni de lucro.
 ***
 ## INDICE
 * [Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
