@@ -2,8 +2,6 @@
 ***
 ![](https://github.com/Alejandro1901/ProcesadoresDB/blob/main/images/Procesadores_Intel.jpg)
 
-
-**¡AVISO!** Este proyecto ha sido realizado con fines educativos, no con fines comerciales ni de lucro.
 ***
 ## INDICE
 * [Principal](https://github.com/Alejandro1901/ProcesadoresDB/wiki)
@@ -24,4 +22,8 @@
 * [Manual de usuario](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-Usuario)
 * [Manual de administración](https://github.com/Alejandro1901/ProcesadoresDB/wiki/Manual-de-administraci%C3%B3n)
 
+
+***
+
+**¡AVISO!** Este proyecto ha sido realizado con fines educativos, no con fines comerciales ni de lucro.
 
