@@ -12,4 +12,5 @@ La ventaja principal de nuestra herramienta respecto a las ya existentes en las 
 
 * Una placa base solo puede tener un tipo de socket, incluyendo las [placas con varios socket](https://sites.google.com/site/elabcdelasmotherbroads/-que-es-una-placa-multiprocesador). Por otra parte, un socket estara colocado en una o más placas bases del mercado.
 
-* Un procesador solamente puede tener una arquitectura, ya que seria un sinsentido que tuviese más o ninguna. Una arquitectura, por su parte, sera la base que se ha seguido para fabricar uno o más procesadores.
+* Un procesador solamente puede tener una arquitectura, ya que no puede tener mas de una arquitectura. Una arquitectura, por su parte, sera la base que se ha seguido para fabricar uno o más procesadores.
+
